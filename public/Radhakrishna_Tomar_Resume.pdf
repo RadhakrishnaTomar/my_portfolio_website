@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1884 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+14 TL
+/F1 16 Tf
+(RADHAKRISHNA TOMAR) Tj
+/F1 10 Tf
+T* (Software Engineer | Ruby on Rails Developer) Tj
+T* (Location: India | Email: [ADD YOUR PROFESSIONAL EMAIL] | LinkedIn: [ADD PROFILE]) Tj
+T* () Tj
+T* (PROFESSIONAL SUMMARY) Tj
+T* (Software Engineer specializing in Ruby on Rails development with 3+ years of) Tj
+T* (professional experience building scalable web applications, RESTful APIs, and) Tj
+T* (backend solutions including appointment booking, notifications, and payments.) Tj
+T* () Tj
+T* (TECHNICAL SKILLS) Tj
+T* (Languages: Ruby, JavaScript, Java \(Core\), HTML5, CSS3) Tj
+T* (Backend: Ruby on Rails, RESTful APIs, MVC, ActiveRecord, Auth, Background Jobs) Tj
+T* (Frontend: HTML, CSS, Bootstrap, JavaScript, jQuery, AJAX, HAML) Tj
+T* (Databases: PostgreSQL, MySQL, SQLite, Database Design, Query Optimization) Tj
+T* (Libraries: Devise, ActiveAdmin, Sidekiq, Redis, RSpec, FactoryBot, Pundit, CanCanCan) Tj
+T* (Integrations: AWS S3, MinIO, Plivo, AWS SNS, SMTP, JWT, OAuth2, Payment Gateways) Tj
+T* (Tools: Git, GitHub, Postman, VS Code, Sublime Text, Jira) Tj
+T* () Tj
+T* (EXPERIENCE) Tj
+T* (Ruby on Rails Developer - GlintSys / GlintSys WebTech Pvt. Ltd. [Start Date - Present]) Tj
+T* (- Customized the Chatwoot platform based on project requirements.) Tj
+T* (- Worked with Ruby on Rails backend functionality and existing codebases.) Tj
+T* () Tj
+T* (PROJECTS) Tj
+T* (1. Chatwoot Customization \(Ruby on Rails, Ruby, JavaScript, PostgreSQL, Redis\)) Tj
+T* (2. Petzai - Pet Service Booking Platform \(Rails, PostgreSQL, S3, MinIO, Plivo, SNS\)) Tj
+T* (3. Famealie - Family Meal Planning Platform \(Rails, PostgreSQL, Sidekiq, Redis, RSpec\)) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (Master of Computer Applications \(MCA\) - Medicaps University \(2023\) | CGPA: 8.0) Tj
+T* (Bachelor of Science in Computer Science \(B.Sc. CS\) - DAVV, Indore \(2021\)) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2247
+%%EOF
