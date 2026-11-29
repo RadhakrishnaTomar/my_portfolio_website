@@ -6,24 +6,24 @@
   --bg-main: #f8fafc;
   --bg-secondary: #f1f5f9;
   --bg-card: #ffffff;
-  --accent-primary: #4f46e5;
+  --accent-primary: #4338ca;
   --accent-secondary: #0284c7;
   --text-main: #0f172a;
   --text-secondary: #475569;
   --border-subtle: #e2e8f0;
-  --nav-glass: rgba(248, 250, 252, 0.82);
+  --nav-glass: rgba(248, 250, 252, 0.85);
 }
 
 .dark {
-  --bg-main: #0b1020;
-  --bg-secondary: #111827;
-  --bg-card: #151d30;
-  --accent-primary: #6366f1;
+  --bg-main: #080c17;
+  --bg-secondary: #0d1322;
+  --bg-card: #121a2e;
+  --accent-primary: #4f46e5;
   --accent-secondary: #38bdf8;
   --text-main: #f8fafc;
   --text-secondary: #94a3b8;
-  --border-subtle: #263247;
-  --nav-glass: rgba(11, 16, 32, 0.82);
+  --border-subtle: #1e293b;
+  --nav-glass: rgba(8, 12, 23, 0.85);
 }
 
 @theme inline {
@@ -41,7 +41,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 4.5rem;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -58,7 +58,14 @@ body {
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
 ::selection {
-  background-color: rgba(99, 102, 241, 0.3);
+  background-color: rgba(79, 70, 229, 0.3);
   color: var(--text-main);
 }
